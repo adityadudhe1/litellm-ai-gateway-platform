@@ -8,6 +8,11 @@ variable "resource_group_name" {
   default = "rg-litellm-inference-platform"
 }
 
+variable "openai_account_name" {
+  description = "Azure Open AI Account Name"
+  type = string
+}
+
 variable "vnet_name" {
   type    = string
   default = "vnet-litellm"
