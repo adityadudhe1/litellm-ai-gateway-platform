@@ -3,10 +3,10 @@ resource "azurerm_resource_group" "this" {
   location = var.location
 }
 
-resource "azurerm_cognitive_account" "rag" {
+resource "azurerm_cognitive_account" "this" {
   name                = var.openai_account_name
-  location            = azurerm_resource_group.rag.location
-  resource_group_name = azurerm_resource_group.rag.name
+  location            = azurerm_resource_group.this.location
+  resource_group_name = azurerm_resource_group.this.name
   kind     = "OpenAI"
   sku_name = "S0"
   custom_subdomain_name = var.openai_account_name
