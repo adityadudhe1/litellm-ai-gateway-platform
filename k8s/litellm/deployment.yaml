@@ -25,6 +25,11 @@ spec:
             secretKeyRef:
               name: litellm-secret
               key: azure-api-key
+        - name: LITELLM_MASTER_KEY
+          valueFrom:
+            secretKeyRef:
+              name: litellm-secret
+              key: master-key
 
         volumeMounts:
         - name: litellm-config
@@ -50,3 +55,4 @@ spec:
       - name: litellm-config
         configMap:
           name: litellm-config
+aditya [ ~/litellm-ai-gateway-platform/k8s/litellm ]$ 
