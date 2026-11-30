@@ -55,4 +55,3 @@ spec:
       - name: litellm-config
         configMap:
           name: litellm-config
-aditya [ ~/litellm-ai-gateway-platform/k8s/litellm ]$ 
